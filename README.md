@@ -8,34 +8,43 @@ canvas link:
 ## My thought:
 
 - Decide on content -> the "what's the page about"... []
+- Page Theme: Dog breeds I'm considering for when I get a dog. []
 - Make a quick draft on design. []
+- color theme:
+- different grids:
+  - Top priority - The neat venn diagram of desire and practically possible []
+  - The dream dogs: Would love to, but would not work as per everyday life []
+
+- Install axiois [x]
+- Find other npm packages that could help? []
 -
 
 text from the link(translate later):
 "
 
-# Hei frontendere!
+# Hi frontenders!
 
-I denne oppgaven skal dere lage en nettside som:
+In this assigment you are going to create a web page that:
 
-- ..er laget med Vite. Bruk denne kommandoen i terminalen for å lage prosjektet: npm create vite@latest
-- ..bruker en selvvalgt npm pakke. Dere kan finne en npm pakke dere synes er interessant, og lese dere opp på dokumentasjonen om hvordan den skal installeres og brukes.
+- ..is made with Vite. Use this Command in the terminal to start creating the project: npm create vite@latest
+- ..uses a npm package of your choice. Find an npm package of interest, and read the documentation on how to install and use it.
 
-Utover dette kan dere selv velge innhold og utseende på nettsiden, men husk at målet er å bli kjent med Vite/npm og at dette igjen er en mulighet til å lage et prosjekt som kan se bra ut på portfolioen. Derfor anbefaler jeg dere å legge god innsats i prosjektet.
+Otherwise you can choose content and visual design for the webpage, but remember that the idea here is to get better acquaintanced with Vite/npm and that this too is a possibility to create a project that can be a nice addition to your portfolio. Thereby its recommended that everyone puts in effort and good work in this project.
 
-## Npm pakker:
+## Npm packages:
 
-Hvis du er usikker på hvilken pakker du kan bruke har du tre forslag her:
+Here are three suggestions if you're a bit uncertain as to which packages your can use:
 
-- axios - Axios Npm er en HTTP-klient som forenkler API-forespørsler.
-- uuid - genererer unike ID'er (UUID-er) i JavaScript-applikasjoner.
-- date-fns - Et verktøysett for å håndtere datoer i JavaScript gjennom nettleser og Node.js.
+- axios - Axios Npm is an HTTP-client that simplifies API-requests.
+- uuid - genererates unique IDs (UUIDs) in JavaScript-applicatons.
+- date-fns - a tool-kit to handle dates in JavaScript through web-browsers and Node.js.
 
-### Dere skal levere inn 2 linker:
+### Assigment complition is to hand in 2 links:
 
-- Link til GitHub repo
-- Link til GitHub pages
+- Link to GitHub repo
+- Link to GitHub pages
 
-GitHub pages virker litt annerledes sammen med Vite, [her]("https://medium.com/@aishwaryaparab1/deploying-vite-deploying-vite-app-to-github-pages-166fff40ffd3") er en oppskrift til hvordan du kan deploye Vite prosjektet ditt til GH Pages.
+GitHub pages works a bit differently with Vite, [here]("https://medium.com/@aishwaryaparab1/deploying-vite-deploying-vite-app-to-github-pages-166fff40ffd3") is a recipe to how you deploy your Vite project to GH Pages.
 
-Lykke til! 😊👍
+Good luck! 😊👍
+"
