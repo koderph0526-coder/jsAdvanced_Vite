@@ -20,7 +20,7 @@ const tempDog = async () => {
   const realisticDog = ["", "", ""];
   const activeFilter = dogData.filter((dog) => realisticDog.includes(dog.name));
   //dream = wishful thinking
-  const dreamDog = ["Akita"];
+  const dreamDog = ["Akita", "Siberian Husky", "Alaskan Husky"];
 
   const dreamFilter = dogData.filter((dog) => dreamDog.includes(dog.name));
 
@@ -30,7 +30,20 @@ const tempDog = async () => {
   const dreamGrid = document.createElement("div");
   dreamGrid.className = "displayGrid";
 
-  //The card elements
+  //The card elements for realistic dogs
+  activeFilter.forEach((dog) => {
+    const dogArticle = document.createElement("article");
+    const dogTitle = document.createElement("h2");
+    dogTitle.textContent = dog.name;
+    const dogDescription = document.createElement("p");
+    dogDescription.textContent = dog.description;
+    const dogNote = document.createElement("p");
+    //Add styling in css or inline css?
+    dogNote.textContent = dog.temperament;
+    const dogImg = document.createElement("img");
+  });
+
+  //The card elements for dream dogs
   dreamFilter.forEach((dog) => {
     const dogArticle = document.createElement("article");
     const dogTitle = document.createElement("h2");
@@ -45,6 +58,7 @@ const tempDog = async () => {
 
     //Appending'
     dogArticle.append(dogTitle, dogDescription, dogNote);
+    // activeGrid.append(dogArticle);
     dreamGrid.append(dogArticle);
   });
 

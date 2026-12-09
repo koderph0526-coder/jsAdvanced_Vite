@@ -18,3 +18,8 @@ body {
   background-color: #bfd1e0;
   row-gap: 0.5em;
 }
+
+/* OPE, temp styling for better view!! */
+p {
+  padding: 0.3em;
+}
