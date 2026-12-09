@@ -5,6 +5,16 @@
 }
 
 body {
-  background-color: #eddbff;
-  color: green;
+  background-color: #7773e6;
+  color: #001d00;
+}
+
+.displayGrid {
+  margin: 3em 4em;
+  padding: 1em 1.5em;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: #bfd1e0;
+  row-gap: 0.5em;
 }

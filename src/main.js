@@ -8,29 +8,47 @@ const dogBreeds = await axios.get("https://api.thedogapi.com/v1/breeds", {
   headers: { "x-api-key": API_KEY },
 });
 
-const tempDog = async (id, name) => {
+//Fetching the element from html
+const pageView = document.querySelector("#app");
+
+const tempDog = async () => {
   const dogData = await dogBreeds.data;
   console.log(dogData);
 
+  //Filter, to fecth only the breeds of interest.
+  //realistic = dogs actually considered
+  const realisticDog = ["", "", ""];
+  const activeFilter = dogData.filter((dog) => realisticDog.includes(dog.name));
+  //dream = wishful thinking
+  const dreamDog = ["Akita"];
+
+  const dreamFilter = dogData.filter((dog) => dreamDog.includes(dog.name));
+
   //The container to place cards into a grid
-  const grid = document.createElement("div");
+  const realGrid = document.createElement("div");
+  realGrid.className = "displayGrid";
+  const dreamGrid = document.createElement("div");
+  dreamGrid.className = "displayGrid";
+
   //The card elements
-  const dogArticle = document.createElement("article");
-  const dogTitle = document.createElement("h2");
-  dogTitle.textContent = dogData.name;
-  console.log(dogTitle);
-  const dogDescription = document.createElement("p");
-  const dogNote = document.createElement("p");
-  const dogImg = document.createElement("img");
+  dreamFilter.forEach((dog) => {
+    const dogArticle = document.createElement("article");
+    const dogTitle = document.createElement("h2");
+    dogTitle.textContent = dog.name;
+    // console.log(dogTitle);
+    const dogDescription = document.createElement("p");
+    dogDescription.textContent = dog.description;
+    const dogNote = document.createElement("p");
+    //Add styling in css or inline css?
+    dogNote.textContent = dog.temperament;
+    const dogImg = document.createElement("img");
 
-  //Fetching the element from html
-  const pageView = document.querySelector("#app");
+    //Appending'
+    dogArticle.append(dogTitle, dogDescription, dogNote);
+    dreamGrid.append(dogArticle);
+  });
 
-  //Appending'
-  dogArticle.append(dogTitle);
-  grid.append(dogArticle);
-
-  pageView.append(grid);
+  pageView.append(dreamGrid);
 };
 
 tempDog();
