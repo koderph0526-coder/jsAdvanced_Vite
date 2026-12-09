@@ -14,12 +14,13 @@ canvas link:
 - different grids:
   - Top priority - The neat venn diagram of desire and practically possible []
   - The dream dogs: Would love to, but would not work as per everyday life []
-
+  - Card build: article(container), H2(title of the dog breed), P(fact about the dog), bold P(key values or diet/exercise notes), IMG(picture representing the dog breed).
+- Note on the page idea and design: This will let me practice fetching data from API with key and displaying the data with styling in Vite!
 - Install axiois [x]
 - Find other npm packages that could help? []
--
+- Might need another API for the images.
 
-text from the link(translate later):
+text from the link:
 "
 
 # Hi frontenders!
