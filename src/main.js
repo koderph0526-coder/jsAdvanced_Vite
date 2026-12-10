@@ -35,12 +35,15 @@ const tempDog = async () => {
     const dogArticle = document.createElement("article");
     const dogTitle = document.createElement("h2");
     dogTitle.textContent = dog.name;
+    const dogSubtitle = document.createElement("h3");
+    dogSubtitle.textContent = dog.alt_names;
     const dogDescription = document.createElement("p");
     dogDescription.textContent = dog.description;
     const dogNote = document.createElement("p");
     //Add styling in css or inline css?
     dogNote.textContent = dog.temperament;
     const dogImg = document.createElement("img");
+    dogImg.src = dog.image;
   });
 
   //The card elements for dream dogs
@@ -48,6 +51,8 @@ const tempDog = async () => {
     const dogArticle = document.createElement("article");
     const dogTitle = document.createElement("h2");
     dogTitle.textContent = dog.name;
+    const dogSubtitle = document.createElement("h3");
+    dogSubtitle.textContent = dog.alt_names;
     // console.log(dogTitle);
     const dogDescription = document.createElement("p");
     dogDescription.textContent = dog.description;
@@ -55,9 +60,10 @@ const tempDog = async () => {
     //Add styling in css or inline css?
     dogNote.textContent = dog.temperament;
     const dogImg = document.createElement("img");
+    dogImg.src = dog.image.url;
 
     //Appending'
-    dogArticle.append(dogTitle, dogDescription, dogNote);
+    dogArticle.append(dogTitle, dogSubtitle, dogDescription, dogImg, dogNote);
     // activeGrid.append(dogArticle);
     dreamGrid.append(dogArticle);
   });
